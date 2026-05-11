@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet";
-import { Layout } from "@/components/layout/Layout";
+import { Layout } from "../components/layout/Layout";
 
 
 const Privacy = () => {

@@ -1,4 +1,4 @@
-import openKitchen from "@/assets/lazzat-open-kitchen.jpeg";
+import openKitchen from "../../assets/lazzat-open-kitchen.jpeg";
 
 export const HowItWorks = () => (
   <section className="section-padding bg-background px-2 sm:px-0">

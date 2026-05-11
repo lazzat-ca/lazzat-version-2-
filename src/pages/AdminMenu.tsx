@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 
 const API_BASE = "/api";
 
@@ -9,28 +10,38 @@ function fetchAPI(endpoint, opts = {}) {
   }).then(res => res.json());
 }
 
-export default function AdminMenu() {
   const [menu, setMenu] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const navigate = useNavigate();
 
-  // Fetch menu on mount
-  useState(() => {
+  useEffect(() => {
+    const token = localStorage.getItem("admin-session");
+    if (!token) {
+      navigate("/admin");
+      return;
+    }
     fetchAPI("menu-crud").then(res => {
       if (res.ok) setMenu(res.data);
       else setError(res.error || "Failed to load menu");
       setLoading(false);
     });
-  }, []);
+  }, [navigate]);
 
-  // TODO: Add create, update, delete, image upload logic
+  function handleLogout() {
+    localStorage.removeItem("admin-session");
+    navigate("/admin");
+  }
 
   if (loading) return <div className="p-8">Loading menu...</div>;
   if (error) return <div className="p-8 text-red-500">{error}</div>;
 
   return (
     <div className="p-8">
-      <h2 className="text-2xl font-bold mb-4">Menu Management</h2>
+      <div className="flex justify-between items-center mb-4">
+        <h2 className="text-2xl font-bold">Menu Management</h2>
+        <button onClick={handleLogout} className="bg-gold text-black px-4 py-2 rounded font-bold hover:bg-yellow-400 transition">Logout</button>
+      </div>
       <table className="w-full border">
         <thead>
           <tr>

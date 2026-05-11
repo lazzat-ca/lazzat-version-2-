@@ -1,5 +1,5 @@
 // src/lib/shakes-juices-data.ts
-import { MenuItem } from "./menu-types";
+import { MenuItem } from "./menu-types.js";
 
 /* IMAGE IMPORTS — Signature Shakes */
 import imgShakeMango from "@/assets/Mango-Shake.jpeg";

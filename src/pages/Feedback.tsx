@@ -1,6 +1,6 @@
-import { Layout } from "@/components/layout/Layout";
-import { LiveFeedbackSimple } from "@/components/shared/LiveFeedbackSimple";
-import { CustomerTestimonials } from "@/components/shared/CustomerTestimonials";
+import { Layout } from "../components/layout/Layout";
+import { LiveFeedbackSimple } from "../components/shared/LiveFeedbackSimple";
+import { CustomerTestimonials } from "../components/shared/CustomerTestimonials";
 
 const Feedback = () => {
   return (

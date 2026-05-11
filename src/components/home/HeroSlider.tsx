@@ -2,11 +2,11 @@ import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
-import heroRestaurant from "@/assets/hero-restaurant.jpg";
-import heroGrill from "@/assets/hero-grill.jpg";
+import heroRestaurant from "../../assets/hero-restaurant.jpg";
+import heroGrill from "../../assets/hero-grill.jpg";
 // Example local video imports (adjust paths to your files)
-import heroRestaurantVidMp4 from "@/assets/hero-restaurant.mp4";
-import heroGrillVidMp4 from "@/assets/hero-grill.mp4";
+import heroRestaurantVidMp4 from "../../assets/hero-restaurant.mp4";
+import heroGrillVidMp4 from "../../assets/hero-grill.mp4";
 
 const slides = [
   {

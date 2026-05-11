@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { X } from "lucide-react";
 import { cn } from "@/lib/utils";
-import heroRestaurant from "@/assets/hero-restaurant.jpg";
-import ambienceFlowers from "@/assets/ambience-flowers.jpg";
-import aboutKitchen from "@/assets/about-kitchen.jpg";
-import heroGrill from "@/assets/hero-grill.jpg";
+import heroRestaurant from "../../assets/hero-restaurant.jpg";
+import ambienceFlowers from "../../assets/ambience-flowers.jpg";
+import aboutKitchen from "../../assets/about-kitchen.jpg";
+import heroGrill from "../../assets/hero-grill.jpg";
 
 const galleryImages = [
   { src: heroRestaurant, alt: "Elegant dining room", category: "interior" },

@@ -1,5 +1,5 @@
-import { Layout } from "@/components/layout/Layout";
-import SignatureFlavors from "@/components/shared/SignatureFlavors";
+import { Layout } from "../components/layout/Layout";
+import SignatureFlavors from "../components/shared/SignatureFlavors";
 
 const Flavours = () => {
   return (

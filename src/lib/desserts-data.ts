@@ -1,4 +1,4 @@
-import { MenuItem } from "./menu-types";
+import { MenuItem } from "./menu-types.js";
 
 // Only import images for the six required desserts
 import imgCheesecakeOreo from "@/assets/dessert-cheesecake-oreo.jpeg";

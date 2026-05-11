@@ -1,5 +1,5 @@
 // src/lib/menu-data.ts
-import { MenuItem } from "./menu-types";
+import { MenuItem } from "./menu-types.js";
 
 import { proteinCubeSkewerPlatters } from "./protein-cube-skewer-platter-data.ts";
 import { familyPlatters } from "./family-platters-data";

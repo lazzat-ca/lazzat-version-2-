@@ -1,5 +1,5 @@
-import { Layout } from "@/components/layout/Layout";
-import { allergenFilters, allergenIconMap, dietaryFilters } from "@/lib/menu-constants";
+import { Layout } from "../components/layout/Layout";
+import { allergenFilters, allergenIconMap, dietaryFilters } from "../lib/menu-constants";
 import { Leaf, Carrot, Wheat, Milk, Nut, Sprout, Salad } from "lucide-react";
 import { forwardRef } from "react";
 

@@ -1,4 +1,4 @@
-import { json, noStoreHeaders, staleWhileRevalidateHeaders } from "./_lib/security";
+import { json, noStoreHeaders, staleWhileRevalidateHeaders } from "./_lib/security.js";
 import { getCachedMenuItems } from "../src/lib/menu-data";
 
 const CDN_S_MAXAGE_SECONDS = 300;

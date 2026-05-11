@@ -1,4 +1,4 @@
-import { Layout } from "@/components/layout/Layout";
+import { Layout } from "../components/layout/Layout";
 import { useEffect, useRef, useState } from "react";
 import { MapPin, Clock, Phone, Navigation, Copy, Share2, Wifi, Car, ShoppingBag, LucideIcon } from "lucide-react";
 import {
@@ -7,8 +7,8 @@ import {
   getMapsLink,
   getTravelTimeMinutes,
   requestUserLocation,
-} from "@/lib/location-utils";
-import { branchLocations } from "@/lib/locations-data";
+} from "../lib/location-utils";
+import { branchLocations } from "../lib/locations-data";
 
 /* =====================
    Location Data

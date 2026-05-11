@@ -1,4 +1,4 @@
-import { MenuItem } from "./menu-types";
+import { MenuItem } from "./menu-types.js";
 import imgChicken from "@/assets/chicken.jpeg";
 import imgLamb from "@/assets/lamb.jpeg";
 import imgPaneer from "@/assets/paneer.jpeg";

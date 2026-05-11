@@ -1,6 +1,6 @@
-import { Layout } from "@/components/layout/Layout";
+import { Layout } from "../components/layout/Layout";
 import { Clock, ArrowRight } from "lucide-react";
-import { blogPosts } from "@/lib/blog-data";
+import { blogPosts } from "../lib/blog-data";
 import { Link } from "react-router-dom";
 
 const Blog = () => {

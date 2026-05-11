@@ -1,12 +1,12 @@
 import { Layout } from "@/components/layout/Layout";
-import lazzatFoodBox from "@/assets/lazzat-food-item-box.jpeg";
-import lazzatLoc from "@/assets/Lazzat loc.jpeg";
-import lazzatFoodBoxes from "@/assets/lazzat-food-boxes.jpeg";
-import saltCounter from "@/assets/salt-counter.jpeg";
-import lazzatMulticulture from "@/assets/lazzat-multiculture.jpeg";
-import lazzatSauceBranding from "@/assets/lazzat-sauce-branding-shot.jpeg";
-import lazzatExterior from "@/assets/lazzat-exterior.jpeg";
-import lazzatWallDesign from "@/assets/Lazzat-wall-Design.jpg";
+import lazzatFoodBox from "../assets/lazzat-food-item-box.jpeg";
+import lazzatLoc from "../assets/Lazzat loc.jpeg";
+import lazzatFoodBoxes from "../assets/lazzat-food-boxes.jpeg";
+import saltCounter from "../assets/salt-counter.jpeg";
+import lazzatMulticulture from "../assets/lazzat-multiculture.jpeg";
+import lazzatSauceBranding from "../assets/lazzat-sauce-branding-shot.jpeg";
+import lazzatExterior from "../assets/lazzat-exterior.jpeg";
+import lazzatWallDesign from "../assets/Lazzat-wall-Design.jpg";
 import { HealthyPromise } from "@/components/home/HealthyPromise";
 import { menuItemsFlat } from "@/lib/menu-data";
 

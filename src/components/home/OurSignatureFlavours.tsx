@@ -1,12 +1,12 @@
 
-import periPeriSauce from "@/assets/bbq-sauce.jpeg";
-import creamyGarlicSauce from "@/assets/garlic-powder.580.jpeg";
-import grilledWrap from "@/assets/bbq-steak-wrap.531.jpeg";
-import bbqSkewer from "@/assets/chicken-skewers.jpeg";
-import southAsian from "@/assets/biryani-classic.jpeg";
-import mediterranean from "@/assets/chicken-seekh.jpeg";
-import cleanProteins from "@/assets/sajji.jpeg";
-import vibrantSides from "@/assets/SIDE-SALAD.jpg";
+import periPeriSauce from "../../assets/bbq-sauce.jpeg";
+import creamyGarlicSauce from "../../assets/garlic-powder.580.jpeg";
+import grilledWrap from "../../assets/bbq-steak-wrap.531.jpeg";
+import bbqSkewer from "../../assets/chicken-skewers.jpeg";
+import southAsian from "../../assets/biryani-classic.jpeg";
+import mediterranean from "../../assets/chicken-seekh.jpeg";
+import cleanProteins from "../../assets/sajji.jpeg";
+import vibrantSides from "../../assets/SIDE-SALAD.jpg";
 import { useNavigate } from "react-router-dom";
 import { menuItemsFlat } from "@/lib/menu-data";
 

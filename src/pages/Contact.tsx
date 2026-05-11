@@ -1,9 +1,9 @@
 import { useState, useEffect, useRef } from "react";
-import { Layout } from "@/components/layout/Layout";
+import { Layout } from "../components/layout/Layout";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
-import { useToast } from "@/hooks/use-toast";
-import { findNearestLocation, requestUserLocation } from "@/lib/location-utils";
-import { branchLocations } from "@/lib/locations-data";
+import { useToast } from "../hooks/use-toast";
+import { findNearestLocation, requestUserLocation } from "../lib/location-utils";
+import { branchLocations } from "../lib/locations-data";
 const locationsWithCoords = branchLocations;
 
 function LocationsList() {

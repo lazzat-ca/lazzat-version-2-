@@ -1,7 +1,7 @@
 import { useParams, useNavigate } from "react-router-dom";
-import { blogPosts } from "@/lib/blog-data";
-import { Layout } from "@/components/layout/Layout";
-import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
+import { blogPosts } from "../lib/blog-data";
+import { Layout } from "../components/layout/Layout";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "../components/ui/accordion";
 
 
 const BlogDetail = () => {

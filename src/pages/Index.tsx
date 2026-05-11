@@ -1,11 +1,11 @@
 import { Suspense, lazy } from "react";
-import { Layout } from "@/components/layout/Layout";
-import { RouteLoader } from "@/components/shared/RouteLoader";
-import { HeroSlider } from "@/components/home/HeroSlider";
-import { AboutSection } from "@/components/home/AboutSection";
-import { CulturalRespect } from "@/components/home/CulturalRespect";
-import { HowItWorks } from "@/components/home/HowItWorks";
-import CustomerFavourite from "@/components/home/CustomerFavourite";
+import { Layout } from "../components/layout/Layout";
+import { RouteLoader } from "../components/shared/RouteLoader";
+import { HeroSlider } from "../components/home/HeroSlider";
+import { AboutSection } from "../components/home/AboutSection";
+import { CulturalRespect } from "../components/home/CulturalRespect";
+import { HowItWorks } from "../components/home/HowItWorks";
+import CustomerFavourite from "../components/home/CustomerFavourite";
 
 const FeaturedItems = lazy(() =>
   import("@/components/home/FeaturedItems").then((module) => ({

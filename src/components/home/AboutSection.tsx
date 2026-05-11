@@ -1,8 +1,8 @@
-// import saltCounter from "@/assets/salt-counter.jpeg";
-// import lazzatLoc from "@/assets/Lazzat loc.jpeg";
-import lazzatWall from "@/assets/Lazzat-wall-Design.jpg";
-import saltCounter from "@/assets/salt-counter.jpeg";
-import lazzatLoc from "@/assets/Lazzat loc.jpeg";
+// import saltCounter from "../../assets/salt-counter.jpeg";
+// import lazzatLoc from "../../assets/Lazzat loc.jpeg";
+import lazzatWall from "../../assets/Lazzat-wall-Design.jpg";
+import saltCounter from "../../assets/salt-counter.jpeg";
+import lazzatLoc from "../../assets/Lazzat loc.jpeg";
 
 export const AboutSection = () => {
   const images = [

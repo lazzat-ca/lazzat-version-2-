@@ -10,24 +10,24 @@ import {
 
 import { useMemo, useState, useRef, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import AllergenInfo from "@/components/shared/AllergenInfo";
+import AllergenInfo from "../components/shared/AllergenInfo";
 import type { SauceItem } from "../lib/menu-types";
 import { Helmet } from "react-helmet";
-import { Layout } from "@/components/layout/Layout";
+import { Layout } from "../components/layout/Layout";
 import { Flame, X, Filter, ChevronLeft, ChevronRight, Info } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/utils";
 import {
   menuItemsFlat,
-} from "@/lib/menu-data";
+} from "../lib/menu-data";
 // ...removed sauces import
-import type { MenuItem } from "@/lib/menu-types";
-import { findSauce } from "@/lib/find-sauce";
-import { spices } from "@/lib/spices-data";
+import type { MenuItem } from "../lib/menu-types";
+import { findSauce } from "../lib/find-sauce";
+import { spices } from "../lib/spices-data";
 import {
   filterMenuItems,
   hasSelectedDietaryFilter,
-} from "@/lib/menu-filter-engine";
-import { BuildYourShake } from "@/components/menu/BuildYourShake";
+} from "../lib/menu-filter-engine";
+import { BuildYourShake } from "../components/menu/BuildYourShake";
 
 type MenuApiResponse = {
   ok?: boolean;
