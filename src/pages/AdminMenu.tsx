@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
+export default function AdminMenu() {
+
 const API_BASE = "/api";
 
 function fetchAPI(endpoint, opts = {}) {
