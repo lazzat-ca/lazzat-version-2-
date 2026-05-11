@@ -19,7 +19,7 @@ export default async function handler(req) {
 
   // GET: List all categories
   if (method === 'GET') {
-    const categories = await kv.get(CATEGORY_KV_KEY);
+    const categories = (await kv.get(CATEGORY_KV_KEY)) as any[] || [];
     return new Response(JSON.stringify({ ok: true, data: categories || [] }), {
       headers: { 'Content-Type': 'application/json' },
     });
@@ -31,7 +31,7 @@ export default async function handler(req) {
     if (!body || !body.name) {
       return new Response(JSON.stringify({ ok: false, error: 'Missing name' }), { status: 400 });
     }
-    const categories = (await kv.get(CATEGORY_KV_KEY)) || [];
+    const categories = (await kv.get(CATEGORY_KV_KEY)) as any[] || [];
     if (categories.some((cat) => cat.name === body.name)) {
       return new Response(JSON.stringify({ ok: false, error: 'Category exists' }), { status: 400 });
     }
@@ -47,7 +47,7 @@ export default async function handler(req) {
     if (!body || !body.id || !body.newName) {
       return new Response(JSON.stringify({ ok: false, error: 'Missing fields' }), { status: 400 });
     }
-    let categories = (await kv.get(CATEGORY_KV_KEY)) || [];
+    let categories = (await kv.get(CATEGORY_KV_KEY)) as any[] || [];
     const idx = categories.findIndex((cat) => cat.id === body.id);
     if (idx === -1) {
       return new Response(JSON.stringify({ ok: false, error: 'Category not found' }), { status: 404 });

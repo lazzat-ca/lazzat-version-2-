@@ -2,19 +2,19 @@
 import { MenuItem } from "./menu-types.js";
 
 /* IMAGE IMPORTS — Signature Shakes */
-import imgShakeMango from "@/assets/Mango-Shake.jpeg";
-import imgShakeStrawberry from "@/assets/Strawberry-Shake.jpeg";
-import imgShakeCoconut from "@/assets/Coconut-Shake.jpeg";
-import imgShakeAllBerry from "@/assets/All-Berry-Shake.jpeg";
-import imgShakeAlmondDate from "@/assets/Almond-Date-Shake.jpeg";
+import imgShakeMango from "../assets/Mango-Shake.jpeg";
+import imgShakeStrawberry from "../assets/Strawberry-Shake.jpeg";
+import imgShakeCoconut from "../assets/Coconut-Shake.jpeg";
+import imgShakeAllBerry from "../assets/All-Berry-Shake.jpeg";
+import imgShakeAlmondDate from "../assets/Almond-Date-Shake.jpeg";
 
 /* IMAGE IMPORTS — Popular Fruit Blends */
-import imgBlendBlueLagoon from "@/assets/Blue-Lagoon.jpeg";
-import imgBlendTropical from "@/assets/Tropical-Blend.jpeg";
-import imgBlendBerryBurst from "@/assets/Berry-Burst-Blend.jpeg";
-import imgBlendSunrise from "@/assets/Sunrise-Blend.jpeg";
-import imgBlendWatermelon from "@/assets/Watermelon-Cooler.jpeg";
-import imgBlendGreen from "@/assets/Green-Blend.jpeg";
+import imgBlendBlueLagoon from "../assets/Blue-Lagoon.jpeg";
+import imgBlendTropical from "../assets/Tropical-Blend.jpeg";
+import imgBlendBerryBurst from "../assets/Berry-Burst-Blend.jpeg";
+import imgBlendSunrise from "../assets/Sunrise-Blend.jpeg";
+import imgBlendWatermelon from "../assets/Watermelon-Cooler.jpeg";
+import imgBlendGreen from "../assets/Green-Blend.jpeg";
 
 export const shakesAndJuices: Record<string, MenuItem[]> = {
   "Shakes": [

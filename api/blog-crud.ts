@@ -20,7 +20,7 @@ export default async function handler(req) {
 
   // GET: List all blog posts
   if (method === 'GET') {
-    const blogs = await kv.get(BLOG_KV_KEY);
+    const blogs = (await kv.get(BLOG_KV_KEY)) as any[] || [];
     return new Response(JSON.stringify({ ok: true, data: blogs || [] }), {
       headers: { 'Content-Type': 'application/json' },
     });
@@ -45,7 +45,7 @@ export default async function handler(req) {
       const blob = await put(`blog-images/${Date.now()}-${name}`, buffer, { contentType: type });
       imageUrl = blob.url;
     }
-    const blogs = (await kv.get(BLOG_KV_KEY)) || [];
+    const blogs = (await kv.get(BLOG_KV_KEY)) as any[] || [];
     const newBlog = {
       id: Date.now(),
       title: body.title,
@@ -69,7 +69,7 @@ export default async function handler(req) {
     if (!body || !body.id) {
       return new Response(JSON.stringify({ ok: false, error: 'Missing id' }), { status: 400 });
     }
-    let blogs = (await kv.get(BLOG_KV_KEY)) || [];
+    let blogs = (await kv.get(BLOG_KV_KEY)) as any[] || [];
     const idx = blogs.findIndex((b) => b.id === body.id);
     if (idx === -1) {
       return new Response(JSON.stringify({ ok: false, error: 'Blog not found' }), { status: 404 });
