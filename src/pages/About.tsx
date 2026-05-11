@@ -1,0 +1,246 @@
+import { Layout } from "@/components/layout/Layout";
+import lazzatFoodBox from "@/assets/lazzat-food-item-box.jpeg";
+import lazzatLoc from "@/assets/Lazzat loc.jpeg";
+import lazzatFoodBoxes from "@/assets/lazzat-food-boxes.jpeg";
+import saltCounter from "@/assets/salt-counter.jpeg";
+import lazzatMulticulture from "@/assets/lazzat-multiculture.jpeg";
+import lazzatSauceBranding from "@/assets/lazzat-sauce-branding-shot.jpeg";
+import lazzatExterior from "@/assets/lazzat-exterior.jpeg";
+import lazzatWallDesign from "@/assets/Lazzat-wall-Design.jpg";
+import { HealthyPromise } from "@/components/home/HealthyPromise";
+import { menuItemsFlat } from "@/lib/menu-data";
+
+const About = () => {
+  return (
+    <Layout>
+      {/* Hero Section */}
+      <section className="relative pt-28 pb-8 md:pt-40 md:pb-16 bg-background">
+        <div className="container-luxury px-4">
+          <div className="text-center max-w-4xl mx-auto">
+            <div className="gold-divider w-12 md:w-16 mx-auto mb-4 md:mb-6" />
+            <h1 className="font-serif text-3xl md:text-5xl lg:text-6xl text-foreground mb-4 md:mb-6">
+              The Lazzat <span className="text-primary">Story</span>
+            </h1>
+          </div>
+        </div>
+      </section>
+
+      {/* Story Section */}
+      <section className="relative pt-12 pb-8 md:pt-28 md:pb-16 bg-background">
+        <div className="container-luxury px-4">
+          <div className="story-ambient grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 gap-y-10 items-center">
+            <div>
+              <div className="story-glow-image p-2 md:p-3 max-w-sm md:max-w-md mx-auto">
+                <img
+                  src={lazzatLoc}
+                  alt="Lazzat restaurant location in Brampton"
+                  className="w-full rounded-lg gold-border relative z-10"
+                />
+              </div>
+            </div>
+            <div>
+              <h2 className="font-serif text-2xl md:text-4xl text-foreground mb-4 md:mb-6">
+                The Lazzat <span className="text-primary">Story</span>
+              </h2>
+              <div className="space-y-3 md:space-y-5 text-muted-foreground font-sans text-sm md:text-base leading-relaxed">
+                <p>
+                  Lazzat is what happens when a team of chefs with decades in Canadian<br />
+                  kitchens decides to stop taking shortcuts.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Journey Section */}
+      <section className="relative pt-8 pb-8 md:pt-16 md:pb-16 bg-background">
+        <div className="container-luxury px-4">
+          <div className="story-ambient grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 gap-y-10 items-center">
+            <div className="order-2 lg:order-1">
+                <h2 className="font-serif text-2xl md:text-4xl text-foreground mb-4 md:mb-6">
+                  The <span className="text-primary">Menu</span>
+                </h2>
+                <div className="space-y-3 md:space-y-5 text-muted-foreground font-sans text-sm md:text-base leading-relaxed">
+                  <p>
+                    The menu is fire-grilled skewers, chef-built salads over basmati or fresh<br />
+                    greens, and shakes blended from whole fruit the moment you order — no<br />
+                    syrups, no powders, no pre-mixed bases. Every recipe is signed off by a chef<br />
+                    currently teaching at George Brown and Sheridan.
+                  </p>
+                </div>
+            </div>
+            <div className="order-1 lg:order-2">
+              <div className="story-glow-image p-2 md:p-3 max-w-sm md:max-w-md mx-auto">
+                <img
+                  src={lazzatMulticulture}
+                  alt="Lazzat multicultural food"
+                  className="w-full rounded-lg gold-border relative z-10"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Lazzat Paragraph and Image (two columns) */}
+      <section className="relative pt-8 pb-8 md:pt-16 md:pb-16 bg-background">
+        <div className="container-luxury px-4">
+          <div className="story-ambient grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 gap-y-10 items-center">
+            <div className="order-1 lg:order-1">
+              <div className="story-glow-image p-2 md:p-3 max-w-sm md:max-w-md mx-auto">
+                <img
+                  src={saltCounter}
+                  alt="Himalayan salt counter at Lazzat"
+                  className="w-full rounded-lg gold-border relative z-10"
+                />
+              </div>
+            </div>
+            <div className="order-2 lg:order-2">
+              <div className="space-y-3 md:space-y-5 text-muted-foreground font-sans text-sm md:text-base leading-relaxed">
+                <h2 className="font-serif text-2xl md:text-4xl text-foreground mb-4 md:mb-6 text-left">The <span className="text-primary">Counter</span></h2>
+                <p className="text-left">
+                  The counter is carved from real Himalayan pink salt — eight hundred million<br />
+                  years old, mined in Pakistan for twenty-five centuries, eighty-four natural<br />
+                  minerals in every brick. The pendants above it are the same salt, lit from<br />
+                  within. Touch the counter when you order. It's real.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Built by Experience, Not Guesswork Section */}
+      <section className="relative pt-8 pb-8 md:pt-16 md:pb-16 bg-background">
+        <div className="container-luxury px-4">
+          <div className="story-ambient grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 gap-y-10 items-center">
+            <div className="order-1 lg:order-1">
+              <div className="space-y-3 md:space-y-5 text-muted-foreground font-sans text-sm md:text-base leading-relaxed">
+                <h2 className="font-serif text-2xl md:text-4xl text-foreground mb-4 md:mb-6 text-left">The <span className="text-primary">Menu for All</span></h2>
+                <p className="text-left">
+                  One menu welcomes every appetite, with dairy-free, gluten-free, nut-free, and<br />
+                  egg-free paths on every page. The kitchen is open. The blender runs when<br />
+                  you order. The fire is always lit.
+                </p>
+                <p className="text-left">
+                  McVean Drive, Brampton. Pull up a chair.
+                </p>
+              </div>
+            </div>
+            <div className="order-2 lg:order-2">
+              <div className="story-glow-image p-2 md:p-3 max-w-sm md:max-w-md mx-auto">
+                <img
+                  src={lazzatSauceBranding}
+                  alt="Lazzat sauce branding shot"
+                  className="w-full rounded-lg gold-border relative z-10"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Not Just Cuisine, But Commitment Section */}
+      <section className="relative pt-8 pb-8 md:pt-16 md:pb-16 bg-background">
+        <div className="container-luxury px-4">
+          <div className="story-ambient grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 gap-y-10 items-center">
+            <div className="order-2 lg:order-2">
+              <div className="space-y-3 md:space-y-5 text-muted-foreground font-sans text-sm md:text-base leading-relaxed">
+                <h2 className="font-serif text-2xl md:text-4xl text-foreground mb-4 md:mb-6 text-left">Not Just Cuisine, But <span className="text-primary">Commitment</span></h2>
+                <p className="text-left">
+                  At <span className="text-primary">Lazzat</span>, we bring flavors from across the globe to your plate. <span className="text-primary">One world, different cultures.</span>
+                </p>
+                <p className="text-left">
+                  While most restaurants focus on a few items, we <span className="text-primary">celebrate variety.</span>
+                </p>
+                <p className="text-left">
+                  Every dish is thoughtfully prepared to respect diverse dietary traditions, offering <span className="text-primary">inclusive options</span> without compromising on taste or experience.
+                </p>
+                <p className="text-left pt-2">
+                  Because you shouldn't have to choose between:
+                </p>
+                <p className="text-left">
+                  <span className="text-primary">• Speed</span> and <span className="text-primary">Flavor</span>
+                </p>
+                <p className="text-left">
+                  <span className="text-primary">• Healthy</span> and <span className="text-primary">Hearty</span>
+                </p>
+                <p className="text-left">
+                  <span className="text-primary">• Traditional Spices</span> and <span className="text-primary">Modern Balance</span>
+                </p>
+              </div>
+            </div>
+            <div className="order-1 lg:order-1">
+              <div className="story-glow-image p-2 md:p-3 max-w-sm md:max-w-md mx-auto">
+                <img
+                  src={lazzatExterior}
+                  alt="Lazzat exterior"
+                  className="w-full rounded-lg gold-border relative z-10"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Menu Nod Section */}
+      <section className="relative py-10 md:py-16 bg-background">
+        <div className="container-luxury px-4 max-w-2xl mx-auto text-center">
+          <h2 className="font-serif text-2xl md:text-3xl text-foreground mb-4">Curious about our flavors?</h2>
+          <p className="font-sans text-base md:text-lg text-muted-foreground mb-6">
+            Explore our full menu to discover the signature dishes, sauces, and sides that make Lazzat unique.
+          </p>
+          <div className="flex flex-wrap justify-center gap-4 mb-6">
+            {menuItemsFlat.slice(0, 4).map((item) => (
+              <img
+                key={item.id}
+                src={item.image}
+                alt={item.name}
+                className="w-44 h-44 md:w-56 md:h-56 object-cover rounded-2xl shadow-xl border border-primary/20 bg-white"
+                loading="lazy"
+              />
+            ))}
+          </div>
+          <a
+            href="/menu"
+            className="inline-block px-6 py-3 rounded-lg bg-primary text-white font-semibold shadow-md hover:bg-primary/90 transition-colors duration-200"
+          >
+            Explore Menu
+          </a>
+        </div>
+      </section>
+
+      {/* Healthy Promise Section */}
+      <HealthyPromise />
+
+      {/* Taste the World Section */}
+      <section className="relative py-10 md:py-16 bg-background">
+        <div className="container-luxury px-4 max-w-2xl mx-auto text-center">
+          <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-2">Taste the World.</h2>
+          <h3 className="font-serif text-2xl md:text-3xl text-primary mb-2">Crafted Fresh.</h3>
+          <h3 className="font-serif text-2xl md:text-3xl text-foreground mb-4">Served Fast.</h3>
+          <p className="font-sans text-base md:text-lg text-muted-foreground mb-6">
+            Experience premium global grills that honor tradition while embracing innovation. Your extraordinary meal awaits.
+          </p>
+          <div className="flex flex-col sm:flex-row justify-center gap-4 mt-4">
+            <a
+              href="/order"
+              className="btn-gold pulse-gold w-full sm:w-auto text-center"
+            >
+              Order Now
+            </a>
+            <a
+              href="/locations"
+              className="btn-outline-white pulse-gold w-full sm:w-auto text-center"
+            >
+              Find Nearest Location
+            </a>
+          </div>
+        </div>
+      </section>
+    </Layout>
+  );
+};
+
+export default About;
